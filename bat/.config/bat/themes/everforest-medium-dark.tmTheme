@@ -3,11 +3,11 @@
 <plist version="1.0">
   <dict>
     <key>name</key>
-    <string>Everforest Dark Medium</string>
+    <string>Everforest Medium Dark</string>
     <key>semanticClass</key>
-    <string>theme.dark.everforest-dark-medium</string>
+    <string>theme.dark.everforest-medium-dark</string>
     <key>uuid</key>
-    <string>4d0379b5-ef82-467b-b8b8-365889420646</string>
+    <string>0c64c3bf-7ac2-5f37-8427-bbb70c01feb3</string>
     <key>author</key>
     <string>Everforest (adapted for bat)</string>
     <key>colorSpaceName</key>
@@ -19,31 +19,23 @@
       <dict>
         <key>settings</key>
         <dict>
-            <key>background</key>
-            <string>#272e33</string>
-
-            <key>foreground</key>
-            <string>#d3c6aa</string>
-
-            <key>caret</key>
-            <string>#d3c6aa</string>
-
-            <key>lineHighlight</key>
-            <string>#2e383c</string>
-
-            <key>selection</key>
-            <string>#37414566</string>
-
-            <key>activeGuide</key>
-            <string>#414b50</string>
-
-            <key>gutterForeground</key>
-            <string>#4f5b58</string>
-
-            <key>accent</key>
-            <string>#a7c080</string>
+          <key>background</key>
+          <string>#2d353b</string>
+          <key>foreground</key>
+          <string>#d3c6aa</string>
+          <key>caret</key>
+          <string>#d3c6aa</string>
+          <key>lineHighlight</key>
+          <string>#343f44</string>
+          <key>selection</key>
+          <string>#475258</string>
+          <key>activeGuide</key>
+          <string>#56635f</string>
+          <key>gutterForeground</key>
+          <string>#56635f</string>
+          <key>accent</key>
+          <string>#a7c080</string>
         </dict>
-
       </dict>
 
       <!-- Basics -->
@@ -60,7 +52,7 @@
       </dict>
       <dict>
         <key>name</key>
-        <string>Parens/Brackets/Braces</string>
+        <string>Punctuation</string>
         <key>scope</key>
         <string>punctuation</string>
         <key>settings</key>
@@ -92,14 +84,14 @@
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#83c092</string>
+          <string>#a7c080</string>
         </dict>
       </dict>
       <dict>
         <key>name</key>
-        <string>String escape</string>
+        <string>Numbers &amp; constants</string>
         <key>scope</key>
-        <string>constant.character.escape</string>
+        <string>constant.numeric, constant.language, constant.character, constant.other</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
@@ -108,21 +100,9 @@
       </dict>
       <dict>
         <key>name</key>
-        <string>Numbers &amp; booleans</string>
+        <string>Escapes</string>
         <key>scope</key>
-        <string>constant.numeric, constant.language.boolean, constant.language.false,
-          constant.language.true</string>
-        <key>settings</key>
-        <dict>
-          <key>foreground</key>
-          <string>#d699b6</string>
-        </dict>
-      </dict>
-      <dict>
-        <key>name</key>
-        <string>Constants</string>
-        <key>scope</key>
-        <string>variable.other.constant, entity.name.constant, constant.language</string>
+        <string>constant.character.escape, string.regexp</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
@@ -130,12 +110,12 @@
         </dict>
       </dict>
 
-      <!-- Syntax -->
+      <!-- Language constructs -->
       <dict>
         <key>name</key>
-        <string>Keywords &amp; storage</string>
+        <string>Keywords</string>
         <key>scope</key>
-        <string>keyword, storage.type, storage.modifier, keyword.operator.word, keyword.control</string>
+        <string>keyword, storage, storage.type.function, storage.modifier</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
@@ -144,10 +124,9 @@
       </dict>
       <dict>
         <key>name</key>
-        <string>Operators &amp; punctuation</string>
+        <string>Operators</string>
         <key>scope</key>
-        <string>keyword.operator, punctuation.accessor, punctuation.separator.key-value,
-          punctuation.definition.tag</string>
+        <string>keyword.operator</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
@@ -156,9 +135,31 @@
       </dict>
       <dict>
         <key>name</key>
-        <string>Functions &amp; calls</string>
+        <string>Preprocessor &amp; imports</string>
         <key>scope</key>
-        <string>entity.name.function, meta.function-call, support.function, variable.function</string>
+        <string>meta.preprocessor, keyword.control.import, keyword.control.directive, entity.name.function.preprocessor</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#d699b6</string>
+        </dict>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>Types</string>
+        <key>scope</key>
+        <string>storage.type, support.type, support.class, entity.name.type, entity.name.class, entity.other.inherited-class</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#dbbc7f</string>
+        </dict>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>Functions</string>
+        <key>scope</key>
+        <string>entity.name.function, support.function, meta.function-call, variable.function</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
@@ -169,47 +170,18 @@
         <key>name</key>
         <string>Parameters</string>
         <key>scope</key>
-        <string>variable.parameter, meta.function.parameters</string>
+        <string>variable.parameter</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
           <string>#d3c6aa</string>
         </dict>
       </dict>
-
-      <!-- Types / classes -->
       <dict>
         <key>name</key>
-        <string>Classes / Types</string>
+        <string>Properties &amp; attributes</string>
         <key>scope</key>
-        <string>entity.name.class, entity.other.inherited-class, support.class, entity.name.struct,
-          entity.name.type, support.type</string>
-        <key>settings</key>
-        <dict>
-          <key>foreground</key>
-          <string>#dbbc7f</string>
-          <key>fontStyle</key>
-          <string>italic</string>
-        </dict>
-      </dict>
-      <dict>
-        <key>name</key>
-        <string>Decorators / Annotations</string>
-        <key>scope</key>
-        <string>meta.annotation, meta.decorator, punctuation.decorator</string>
-        <key>settings</key>
-        <dict>
-          <key>foreground</key>
-          <string>#e69875</string>
-        </dict>
-      </dict>
-
-      <!-- Objects / properties -->
-      <dict>
-        <key>name</key>
-        <string>Object properties</string>
-        <key>scope</key>
-        <string>variable.other.property, variable.object.property, meta.property.object</string>
+        <string>variable.other.member, variable.other.property, support.variable.property, entity.other.attribute-name</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
@@ -218,117 +190,31 @@
       </dict>
       <dict>
         <key>name</key>
-        <string>this/self</string>
+        <string>Language variables</string>
         <key>scope</key>
-        <string>variable.language.this, variable.language.self.rust,
-          variable.language.special.self.python</string>
-        <key>settings</key>
-        <dict>
-          <key>foreground</key>
-          <string>#d3c6aa</string>
-        </dict>
-      </dict>
-
-      <!-- Markup / JSON / YAML -->
-      <dict>
-        <key>name</key>
-        <string>JSON/YAML keys &amp; left-hand names</string>
-        <key>scope</key>
-        <string>support.type.property-name.json, entity.name.tag.yaml,
-          support.type.property-name.yaml, punctuation.support.type.property-name.json,
-          punctuation.support.type.property-name.yaml</string>
+        <string>variable.language, support.constant, support.variable</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
           <string>#7fbbb3</string>
         </dict>
       </dict>
-      <dict>
-        <key>name</key>
-        <string>JSON/YAML constants</string>
-        <key>scope</key>
-        <string>constant.language.json, constant.language.yaml</string>
-        <key>settings</key>
-        <dict>
-          <key>foreground</key>
-          <string>#e69875</string>
-        </dict>
-      </dict>
-      <dict>
-        <key>name</key>
-        <string>Markdown headings</string>
-        <key>scope</key>
-        <string>markup.heading, markup.heading.1, markup.heading.2, markup.heading.3,
-          markup.heading.4, markup.heading.5, markup.heading.6</string>
-        <key>settings</key>
-        <dict>
-          <key>foreground</key>
-          <string>#a7c080</string>
-        </dict>
-      </dict>
-      <dict>
-        <key>name</key>
-        <string>Markdown code</string>
-        <key>scope</key>
-        <string>markup.inline.raw, markup.raw.block, punctuation.definition.raw</string>
-        <key>settings</key>
-        <dict>
-          <key>foreground</key>
-          <string>#a7c080</string>
-        </dict>
-      </dict>
-      <dict>
-        <key>name</key>
-        <string>Markdown links</string>
-        <key>scope</key>
-        <string>markup.underline.link, punctuation.definition.link, markup.link</string>
-        <key>settings</key>
-        <dict>
-          <key>foreground</key>
-          <string>#7fbbb3</string>
-        </dict>
-      </dict>
-      <dict>
-        <key>name</key>
-        <string>Diffs</string>
-        <key>scope</key>
-        <string>markup.inserted.diff, markup.deleted.diff, markup.changed.diff,
-          meta.diff.header.from-file, meta.diff.header.to-file</string>
-        <key>settings</key>
-        <dict>
-          <key>foreground</key>
-          <string>#a7c080</string>
-        </dict>
-      </dict>
-
-      <!-- HTML/XML tags -->
       <dict>
         <key>name</key>
         <string>Tags</string>
         <key>scope</key>
-        <string>entity.name.tag</string>
+        <string>entity.name.tag, punctuation.definition.tag</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#7fbbb3</string>
+          <string>#e67e80</string>
         </dict>
       </dict>
       <dict>
         <key>name</key>
-        <string>Attributes</string>
+        <string>Invalid</string>
         <key>scope</key>
-        <string>entity.other.attribute-name</string>
-        <key>settings</key>
-        <dict>
-          <key>foreground</key>
-          <string>#dbbc7f</string>
-        </dict>
-      </dict>
-      <dict>
-        <key>name</key>
-        <string>Entities (&amp;amp; etc.)</string>
-        <key>scope</key>
-        <string>constant.character.entity, constant.character.entity punctuation</string>
+        <string>invalid</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
@@ -336,23 +222,82 @@
         </dict>
       </dict>
 
-      <!-- Regex -->
+      <!-- Markup -->
       <dict>
         <key>name</key>
-        <string>Regex anchors/classes</string>
+        <string>Headings</string>
         <key>scope</key>
-        <string>keyword.control.anchor.regexp, punctuation.definition.character-class.regexp</string>
+        <string>markup.heading, entity.name.section</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#dbbc7f</string>
+          <string>#e67e80</string>
         </dict>
       </dict>
       <dict>
         <key>name</key>
-        <string>Regex groups/backrefs</string>
+        <string>Bold</string>
         <key>scope</key>
-        <string>punctuation.definition.group.regexp, keyword.other.back-reference.regexp</string>
+        <string>markup.bold</string>
+        <key>settings</key>
+        <dict>
+          <key>fontStyle</key>
+          <string>bold</string>
+        </dict>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>Italic</string>
+        <key>scope</key>
+        <string>markup.italic</string>
+        <key>settings</key>
+        <dict>
+          <key>fontStyle</key>
+          <string>italic</string>
+        </dict>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>Links</string>
+        <key>scope</key>
+        <string>markup.underline.link, string.other.link</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#7fbbb3</string>
+          <key>fontStyle</key>
+          <string>underline</string>
+        </dict>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>Inline code</string>
+        <key>scope</key>
+        <string>markup.inline.raw, markup.raw</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#83c092</string>
+        </dict>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>Lists &amp; quotes</string>
+        <key>scope</key>
+        <string>markup.list punctuation.definition.list, markup.quote</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#e69875</string>
+        </dict>
+      </dict>
+
+      <!-- Diff -->
+      <dict>
+        <key>name</key>
+        <string>Diff inserted</string>
+        <key>scope</key>
+        <string>markup.inserted, meta.diff.header.to-file</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
@@ -361,13 +306,24 @@
       </dict>
       <dict>
         <key>name</key>
-        <string>Regex quantifiers/operators</string>
+        <string>Diff deleted</string>
         <key>scope</key>
-        <string>keyword.operator.quantifier.regexp, keyword.operator</string>
+        <string>markup.deleted, meta.diff.header.from-file</string>
         <key>settings</key>
         <dict>
           <key>foreground</key>
-          <string>#e69875</string>
+          <string>#e67e80</string>
+        </dict>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>Diff changed</string>
+        <key>scope</key>
+        <string>markup.changed, meta.diff.range</string>
+        <key>settings</key>
+        <dict>
+          <key>foreground</key>
+          <string>#7fbbb3</string>
         </dict>
       </dict>
     </array>

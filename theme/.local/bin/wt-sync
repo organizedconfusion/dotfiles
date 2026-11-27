@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Copy the tracked Windows Terminal settings (plus generated colour schemes) to Windows.
+# Windows Terminal rewrites its settings file and does not follow WSL symlinks, so this copies.
+# A no-op outside WSL.
+set -euo pipefail
+
+root="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/../../.." && pwd)"
+src="$root/windows-terminal"
+
+command -v cmd.exe >/dev/null || exit 0
+local_appdata="$(wslpath "$(cmd.exe /c 'echo %LOCALAPPDATA%' 2>/dev/null | tr -d '\r')")"
+dest="$local_appdata/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json"
+
+if [ ! -d "$(dirname "$dest")" ]; then
+    echo "Windows Terminal not found at $(dirname "$dest")" >&2
+    exit 1
+fi
+
+# Keep the original once, since this overwrites any edits made in the Windows Terminal UI
+[ -f "$dest" ] && [ ! -f "$dest.pre-dotfiles.bak" ] && cp "$dest" "$dest.pre-dotfiles.bak"
+
+python3 - "$src" "$dest" "$root/theme/.config/theme/current" <<'EOF'
+import json, sys
+src, dest, state = sys.argv[1:]
+settings = json.load(open(f'{src}/settings.json'))
+settings['schemes'] = json.load(open(f'{src}/schemes.json'))
+try:
+    settings['profiles']['defaults']['colorScheme'] = open(state).read().strip()
+except FileNotFoundError:
+    pass
+with open(dest, 'w') as f:
+    json.dump(settings, f, indent=4)
+    f.write('\n')
+EOF
+echo "synced Windows Terminal settings"

@@ -1,0 +1,251 @@
+[delta "everforest-hard-dark"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = everforest-hard-dark
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#d3c6aa"
+	file-decoration-style = "#859289"
+	commit-decoration-style = "#859289" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#9da9a0"
+	hunk-header-decoration-style = "#859289" box ul
+
+	line-numbers-left-style = "#859289"
+	line-numbers-right-style = "#859289"
+	line-numbers-zero-style = "#859289"
+	line-numbers-minus-style = bold "#e67e80"
+	line-numbers-plus-style = bold "#a7c080"
+
+	# Plugin diff background
+	minus-style = syntax "#493b40"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#6a4a4e"
+	# Plugin diff background
+	plus-style = syntax "#3c4841"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#54614e"
+
+	map-styles = \
+		bold purple => syntax "#463f48", \
+		bold blue => syntax "#384b55", \
+		bold cyan => syntax "#3c4841", \
+		bold yellow => syntax "#45443c"
+
+	blame-palette = "#272e33" "#1e2326" "#2e383c" "#414b50"
+
+[delta "everforest-hard-light"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = everforest-hard-light
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#5c6a72"
+	file-decoration-style = "#939f91"
+	commit-decoration-style = "#939f91" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#829181"
+	hunk-header-decoration-style = "#939f91" box ul
+
+	line-numbers-left-style = "#939f91"
+	line-numbers-right-style = "#939f91"
+	line-numbers-zero-style = "#939f91"
+	line-numbers-minus-style = bold "#f85552"
+	line-numbers-plus-style = bold "#8da101"
+
+	# Plugin diff background
+	minus-style = syntax "#ffe7de"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#fdc1b8"
+	# Plugin diff background
+	plus-style = syntax "#f3f5d9"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#d7dc9c"
+
+	map-styles = \
+		bold purple => syntax "#fceced", \
+		bold blue => syntax "#ecf5ed", \
+		bold cyan => syntax "#f3f5d9", \
+		bold yellow => syntax "#fef2d5"
+
+	blame-palette = "#fffbef" "#f2efdf" "#f8f5e4" "#edeada"
+
+[delta "everforest-medium-dark"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = everforest-medium-dark
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#d3c6aa"
+	file-decoration-style = "#859289"
+	commit-decoration-style = "#859289" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#9da9a0"
+	hunk-header-decoration-style = "#859289" box ul
+
+	line-numbers-left-style = "#859289"
+	line-numbers-right-style = "#859289"
+	line-numbers-zero-style = "#859289"
+	line-numbers-minus-style = bold "#e67e80"
+	line-numbers-plus-style = bold "#a7c080"
+
+	# Plugin diff background
+	minus-style = syntax "#514045"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#6e4f53"
+	# Plugin diff background
+	plus-style = syntax "#425047"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#586653"
+
+	map-styles = \
+		bold purple => syntax "#4a444e", \
+		bold blue => syntax "#3a515d", \
+		bold cyan => syntax "#425047", \
+		bold yellow => syntax "#4d4c43"
+
+	blame-palette = "#2d353b" "#232a2e" "#343f44" "#475258"
+
+[delta "everforest-medium-light"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = everforest-medium-light
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#5c6a72"
+	file-decoration-style = "#939f91"
+	commit-decoration-style = "#939f91" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#829181"
+	hunk-header-decoration-style = "#939f91" box ul
+
+	line-numbers-left-style = "#939f91"
+	line-numbers-right-style = "#939f91"
+	line-numbers-zero-style = "#939f91"
+	line-numbers-minus-style = bold "#f85552"
+	line-numbers-plus-style = bold "#8da101"
+
+	# Plugin diff background
+	minus-style = syntax "#fde3da"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#fbbeb0"
+	# Plugin diff background
+	plus-style = syntax "#f0f1d2"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#d6d894"
+
+	map-styles = \
+		bold purple => syntax "#fae8e2", \
+		bold blue => syntax "#e9f0e9", \
+		bold cyan => syntax "#f0f1d2", \
+		bold yellow => syntax "#faedcd"
+
+	blame-palette = "#fdf6e3" "#efebd4" "#f4f0d9" "#e6e2cc"
+
+[delta "everforest-soft-dark"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = everforest-soft-dark
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#d3c6aa"
+	file-decoration-style = "#859289"
+	commit-decoration-style = "#859289" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#9da9a0"
+	hunk-header-decoration-style = "#859289" box ul
+
+	line-numbers-left-style = "#859289"
+	line-numbers-right-style = "#859289"
+	line-numbers-zero-style = "#859289"
+	line-numbers-minus-style = bold "#e67e80"
+	line-numbers-plus-style = bold "#a7c080"
+
+	# Plugin diff background
+	minus-style = syntax "#59464c"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#725358"
+	# Plugin diff background
+	plus-style = syntax "#48584e"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#5c6a58"
+
+	map-styles = \
+		bold purple => syntax "#4e4953", \
+		bold blue => syntax "#3f5865", \
+		bold cyan => syntax "#48584e", \
+		bold yellow => syntax "#55544a"
+
+	blame-palette = "#333c43" "#293136" "#3a464c" "#4d5960"
+
+[delta "everforest-soft-light"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = everforest-soft-light
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#5c6a72"
+	file-decoration-style = "#939f91"
+	commit-decoration-style = "#939f91" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#829181"
+	hunk-header-decoration-style = "#939f91" box ul
+
+	line-numbers-left-style = "#939f91"
+	line-numbers-right-style = "#939f91"
+	line-numbers-zero-style = "#939f91"
+	line-numbers-minus-style = bold "#f85552"
+	line-numbers-plus-style = bold "#8da101"
+
+	# Plugin diff background
+	minus-style = syntax "#fadbd0"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#f5b6a6"
+	# Plugin diff background
+	plus-style = syntax "#e5e6c5"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#cfd08a"
+
+	map-styles = \
+		bold purple => syntax "#f1ddd4", \
+		bold blue => syntax "#e1e7dd", \
+		bold cyan => syntax "#e5e6c5", \
+		bold yellow => syntax "#f1e4c5"
+
+	blame-palette = "#f3ead3" "#e5dfc5" "#eae4ca" "#ddd8be"

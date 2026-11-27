@@ -5,6 +5,8 @@
     path = ~/deltathemes.gitconfig
     path = ~/catppuccin.gitconfig
     path = ~/gruvbox-material.gitconfig
+    path = ~/everforest.gitconfig
+    path = ~/.config/theme/git.conf
 [core]
     autocrlf = input
     editor = nvim
@@ -13,8 +15,6 @@
 [interactive]
     diffFilter = delta --color-only
 [delta]
-    ; features = gruvbox-dark
-    features = gruvbox-material-soft-dark
     navigate = true
     line-numbers = true
     side-by-side = false

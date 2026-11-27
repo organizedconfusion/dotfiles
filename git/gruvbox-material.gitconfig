@@ -1,47 +1,540 @@
-[delta "gruvbox-material-soft-dark"]
+[delta "gruvbox-material-hard-dark-material"]
 	dark = true
-	syntax-theme = gruvbox-material-soft-dark
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-hard-dark-material
 
-	# File
-	file-style = bold "#d4be98"
 	file-added-label = [+]
 	file-copied-label = [==]
 	file-modified-label = [*]
 	file-removed-label = [-]
 	file-renamed-label = [->]
-	file-decoration-style = "#928374" ul ol bold
+	file-style = "#d4be98"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
 
-	# Hunk headers
-	hunk-header-style = italic dim
-	hunk-header-file-style = dim
-	hunk-header-line-number-style = dim
-	hunk-header-decoration-style = box dim
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#a89984"
+	hunk-header-decoration-style = "#928374" box ul
 
-	# Line numbers
-	line-numbers = true
-	line-numbers-left-style = "#7daea3"
-	line-numbers-right-style = "#7daea3"
-	line-numbers-minus-style = "#ea6962"
-	line-numbers-plus-style = "#a9b665"
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
 	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#ea6962"
+	line-numbers-plus-style = bold "#a9b665"
 
-	line-numbers-left-format = " {nm:>3} │"
-	line-numbers-right-format = " {np:>3} │"
+	# Plugin diff background
+	minus-style = syntax "#3c1f1e"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#653a38"
+	# Plugin diff background
+	plus-style = syntax "#32361a"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#4e5439"
 
-	# Diff contents
-	inline-hint-style = syntax
+	map-styles = \
+		bold purple => syntax "#3c333b", \
+		bold blue => syntax "#2e3b3b", \
+		bold cyan => syntax "#333e34", \
+		bold yellow => syntax "#473c29"
 
-	# gruvbox-material bg_diff_red
+	blame-palette = "#1d2021" "#141617" "#282828" "#3c3836"
+
+[delta "gruvbox-material-hard-dark-mix"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-hard-dark-mix
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#e2cca9"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#a89984"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#f2594b"
+	line-numbers-plus-style = bold "#b0b846"
+
+	# Plugin diff background
+	minus-style = syntax "#3c1f1e"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#683430"
+	# Plugin diff background
+	plus-style = syntax "#32361a"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#50552e"
+
+	map-styles = \
+		bold purple => syntax "#3c333b", \
+		bold blue => syntax "#2e3b3b", \
+		bold cyan => syntax "#333e34", \
+		bold yellow => syntax "#473c29"
+
+	blame-palette = "#1d2021" "#141617" "#282828" "#3c3836"
+
+[delta "gruvbox-material-hard-dark-original"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-hard-dark-original
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#ebdbb2"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#a89984"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#fb4934"
+	line-numbers-plus-style = bold "#b8bb26"
+
+	# Plugin diff background
+	minus-style = syntax "#3c1f1e"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#6b2e28"
+	# Plugin diff background
+	plus-style = syntax "#32361a"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#535623"
+
+	map-styles = \
+		bold purple => syntax "#3c333b", \
+		bold blue => syntax "#2e3b3b", \
+		bold cyan => syntax "#333e34", \
+		bold yellow => syntax "#473c29"
+
+	blame-palette = "#1d2021" "#141617" "#282828" "#3c3836"
+
+[delta "gruvbox-material-hard-light-material"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-hard-light-material
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#654735"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#7c6f64"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#c14a4a"
+	line-numbers-plus-style = bold "#6c782e"
+
+	# Plugin diff background
+	minus-style = syntax "#f8e4c9"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#e5b9a6"
+	# Plugin diff background
+	plus-style = syntax "#e4edc8"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#c8c99c"
+
+	map-styles = \
+		bold purple => syntax "#eee2d1", \
+		bold blue => syntax "#d9e1cc", \
+		bold cyan => syntax "#dde5c2", \
+		bold yellow => syntax "#f9eabf"
+
+	blame-palette = "#f9f5d7" "#f3eac7" "#f5edca" "#f2e5bc"
+
+[delta "gruvbox-material-hard-light-mix"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-hard-light-mix
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#514036"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#7c6f64"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#af2528"
+	line-numbers-plus-style = bold "#72761e"
+
+	# Plugin diff background
+	minus-style = syntax "#f8e4c9"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#dfac9a"
+	# Plugin diff background
+	plus-style = syntax "#e4edc8"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#cac996"
+
+	map-styles = \
+		bold purple => syntax "#eee2d1", \
+		bold blue => syntax "#d9e1cc", \
+		bold cyan => syntax "#dde5c2", \
+		bold yellow => syntax "#f9eabf"
+
+	blame-palette = "#f9f5d7" "#f3eac7" "#f5edca" "#f2e5bc"
+
+[delta "gruvbox-material-hard-light-original"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-hard-light-original
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#3c3836"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#7c6f64"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#9d0006"
+	line-numbers-plus-style = bold "#79740e"
+
+	# Plugin diff background
+	minus-style = syntax "#f8e4c9"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#d99f8e"
+	# Plugin diff background
+	plus-style = syntax "#e4edc8"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#ccc891"
+
+	map-styles = \
+		bold purple => syntax "#eee2d1", \
+		bold blue => syntax "#d9e1cc", \
+		bold cyan => syntax "#dde5c2", \
+		bold yellow => syntax "#f9eabf"
+
+	blame-palette = "#f9f5d7" "#f3eac7" "#f5edca" "#f2e5bc"
+
+[delta "gruvbox-material-medium-dark-material"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-medium-dark-material
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#d4be98"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#a89984"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#ea6962"
+	line-numbers-plus-style = bold "#a9b665"
+
+	# Plugin diff background
+	minus-style = syntax "#402120"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#6c3f3c"
+	# Plugin diff background
+	plus-style = syntax "#34381b"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#555a3d"
+
+	map-styles = \
+		bold purple => syntax "#443840", \
+		bold blue => syntax "#374141", \
+		bold cyan => syntax "#3b4439", \
+		bold yellow => syntax "#4f422e"
+
+	blame-palette = "#282828" "#1b1b1b" "#32302f" "#45403d"
+
+[delta "gruvbox-material-medium-dark-mix"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-medium-dark-mix
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#e2cca9"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#a89984"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#f2594b"
+	line-numbers-plus-style = bold "#b0b846"
+
+	# Plugin diff background
+	minus-style = syntax "#402120"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#6f3934"
+	# Plugin diff background
+	plus-style = syntax "#34381b"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#585a32"
+
+	map-styles = \
+		bold purple => syntax "#443840", \
+		bold blue => syntax "#374141", \
+		bold cyan => syntax "#3b4439", \
+		bold yellow => syntax "#4f422e"
+
+	blame-palette = "#282828" "#1b1b1b" "#32302f" "#45403d"
+
+[delta "gruvbox-material-medium-dark-original"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-medium-dark-original
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#ebdbb2"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#a89984"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#fb4934"
+	line-numbers-plus-style = bold "#b8bb26"
+
+	# Plugin diff background
+	minus-style = syntax "#402120"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#72342c"
+	# Plugin diff background
+	plus-style = syntax "#34381b"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#5a5b27"
+
+	map-styles = \
+		bold purple => syntax "#443840", \
+		bold blue => syntax "#374141", \
+		bold cyan => syntax "#3b4439", \
+		bold yellow => syntax "#4f422e"
+
+	blame-palette = "#282828" "#1b1b1b" "#32302f" "#45403d"
+
+[delta "gruvbox-material-medium-light-material"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-medium-light-material
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#654735"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#7c6f64"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#c14a4a"
+	line-numbers-plus-style = bold "#6c782e"
+
+	# Plugin diff background
+	minus-style = syntax "#f9e0bb"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#e7b79b"
+	# Plugin diff background
+	plus-style = syntax "#e6eabc"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#c9c791"
+
+	map-styles = \
+		bold purple => syntax "#efdec3", \
+		bold blue => syntax "#dadec0", \
+		bold cyan => syntax "#dee2b6", \
+		bold yellow => syntax "#fae7b3"
+
+	blame-palette = "#fbf1c7" "#f2e5bc" "#f4e8be" "#eee0b7"
+
+[delta "gruvbox-material-medium-light-mix"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-medium-light-mix
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#514036"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#7c6f64"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#af2528"
+	line-numbers-plus-style = bold "#72761e"
+
+	# Plugin diff background
+	minus-style = syntax "#f9e0bb"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#e0aa8f"
+	# Plugin diff background
+	plus-style = syntax "#e6eabc"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#cbc68c"
+
+	map-styles = \
+		bold purple => syntax "#efdec3", \
+		bold blue => syntax "#dadec0", \
+		bold cyan => syntax "#dee2b6", \
+		bold yellow => syntax "#fae7b3"
+
+	blame-palette = "#fbf1c7" "#f2e5bc" "#f4e8be" "#eee0b7"
+
+[delta "gruvbox-material-medium-light-original"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-medium-light-original
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#3c3836"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#7c6f64"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#9d0006"
+	line-numbers-plus-style = bold "#79740e"
+
+	# Plugin diff background
+	minus-style = syntax "#f9e0bb"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#da9d83"
+	# Plugin diff background
+	plus-style = syntax "#e6eabc"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#cec586"
+
+	map-styles = \
+		bold purple => syntax "#efdec3", \
+		bold blue => syntax "#dadec0", \
+		bold cyan => syntax "#dee2b6", \
+		bold yellow => syntax "#fae7b3"
+
+	blame-palette = "#fbf1c7" "#f2e5bc" "#f4e8be" "#eee0b7"
+
+[delta "gruvbox-material-soft-dark-material"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-soft-dark-material
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#d4be98"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#a89984"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#ea6962"
+	line-numbers-plus-style = bold "#a9b665"
+
+	# Plugin diff background
 	minus-style = syntax "#472322"
-	# 35% red 65% bg0
+	# 35% red 65% bg
 	minus-emph-style = syntax "#724441"
-	minus-non-emph-style = minus-style
-
-	# gruvbox-material bg_diff_green
+	# Plugin diff background
 	plus-style = syntax "#3d4220"
-	# 35% green 65% bg0
+	# 35% green 65% bg
 	plus-emph-style = syntax "#5c5f42"
-	plus-non-emph-style = plus-style
 
 	map-styles = \
 		bold purple => syntax "#4b3e45", \
@@ -49,16 +542,214 @@
 		bold cyan => syntax "#424a3e", \
 		bold yellow => syntax "#574833"
 
-	whitespace-error-style = "#ea6962" reverse
-
-	# Blame
-	blame-code-style = syntax
-	blame-format = "{author:>18} ({commit:>8}) {timestamp:<13} "
 	blame-palette = "#32302f" "#252423" "#3c3836" "#504945"
 
-	# Merge conflicts
-	merge-conflict-begin-symbol = ⌃
-	merge-conflict-end-symbol = ⌄
-	merge-conflict-ours-diff-header-style = "#d8a657" bold
-	merge-conflict-theirs-diff-header-style = "#d8a657" bold overline
-	merge-conflict-ours-diff-header-decoration-style = ''
+[delta "gruvbox-material-soft-dark-mix"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-soft-dark-mix
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#e2cca9"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#a89984"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#f2594b"
+	line-numbers-plus-style = bold "#b0b846"
+
+	# Plugin diff background
+	minus-style = syntax "#472322"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#753e39"
+	# Plugin diff background
+	plus-style = syntax "#3d4220"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#5e6037"
+
+	map-styles = \
+		bold purple => syntax "#4b3e45", \
+		bold blue => syntax "#404946", \
+		bold cyan => syntax "#424a3e", \
+		bold yellow => syntax "#574833"
+
+	blame-palette = "#32302f" "#252423" "#3c3836" "#504945"
+
+[delta "gruvbox-material-soft-dark-original"]
+	dark = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-soft-dark-original
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#ebdbb2"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#a89984"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#fb4934"
+	line-numbers-plus-style = bold "#b8bb26"
+
+	# Plugin diff background
+	minus-style = syntax "#472322"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#783931"
+	# Plugin diff background
+	plus-style = syntax "#3d4220"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#61612c"
+
+	map-styles = \
+		bold purple => syntax "#4b3e45", \
+		bold blue => syntax "#404946", \
+		bold cyan => syntax "#424a3e", \
+		bold yellow => syntax "#574833"
+
+	blame-palette = "#32302f" "#252423" "#3c3836" "#504945"
+
+[delta "gruvbox-material-soft-light-material"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-soft-light-material
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#654735"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#7c6f64"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#c14a4a"
+	line-numbers-plus-style = bold "#6c782e"
+
+	# Plugin diff background
+	minus-style = syntax "#f7d9b9"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#e1af94"
+	# Plugin diff background
+	plus-style = syntax "#dfe1b4"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#c3bf8a"
+
+	map-styles = \
+		bold purple => syntax "#e8d4ba", \
+		bold blue => syntax "#d3d5b8", \
+		bold cyan => syntax "#d7d9ae", \
+		bold yellow => syntax "#f3deaa"
+
+	blame-palette = "#f2e5bc" "#ebdbb2" "#eddeb5" "#e6d5ae"
+
+[delta "gruvbox-material-soft-light-mix"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-soft-light-mix
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#514036"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#7c6f64"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#af2528"
+	line-numbers-plus-style = bold "#72761e"
+
+	# Plugin diff background
+	minus-style = syntax "#f7d9b9"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#dba288"
+	# Plugin diff background
+	plus-style = syntax "#dfe1b4"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#c5be85"
+
+	map-styles = \
+		bold purple => syntax "#e8d4ba", \
+		bold blue => syntax "#d3d5b8", \
+		bold cyan => syntax "#d7d9ae", \
+		bold yellow => syntax "#f3deaa"
+
+	blame-palette = "#f2e5bc" "#ebdbb2" "#eddeb5" "#e6d5ae"
+
+[delta "gruvbox-material-soft-light-original"]
+	light = true
+	# Should match the name of the bat theme
+	syntax-theme = gruvbox-material-soft-light-original
+
+	file-added-label = [+]
+	file-copied-label = [==]
+	file-modified-label = [*]
+	file-removed-label = [-]
+	file-renamed-label = [->]
+	file-style = "#3c3836"
+	file-decoration-style = "#928374"
+	commit-decoration-style = "#928374" bold box ul
+
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = bold
+	hunk-header-line-number-style = bold "#7c6f64"
+	hunk-header-decoration-style = "#928374" box ul
+
+	line-numbers-left-style = "#928374"
+	line-numbers-right-style = "#928374"
+	line-numbers-zero-style = "#928374"
+	line-numbers-minus-style = bold "#9d0006"
+	line-numbers-plus-style = bold "#79740e"
+
+	# Plugin diff background
+	minus-style = syntax "#f7d9b9"
+	# 35% red 65% bg
+	minus-emph-style = syntax "#d4957c"
+	# Plugin diff background
+	plus-style = syntax "#dfe1b4"
+	# 35% green 65% bg
+	plus-emph-style = syntax "#c8bd7f"
+
+	map-styles = \
+		bold purple => syntax "#e8d4ba", \
+		bold blue => syntax "#d3d5b8", \
+		bold cyan => syntax "#d7d9ae", \
+		bold yellow => syntax "#f3deaa"
+
+	blame-palette = "#f2e5bc" "#ebdbb2" "#eddeb5" "#e6d5ae"

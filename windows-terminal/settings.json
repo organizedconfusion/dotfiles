@@ -1,0 +1,61 @@
+{
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": [
+        {
+            "command": { "action": "copy" },
+            "id": "User.copy.224984B4"
+        },
+        {
+            "command": { "action": "splitPane", "split": "auto", "splitMode": "duplicate" },
+            "id": "User.SplitPaneAuto"
+        }
+    ],
+    "alwaysShowTabs": true,
+    "compatibility.enableUnfocusedAcrylic": false,
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{51855cb2-8cce-5362-8f54-464b92b32386}",
+    "disableAnimations": true,
+    "initialCols": 160,
+    "initialRows": 40,
+    "keybindings": [
+        { "id": "Terminal.MoveFocusLeft", "keys": "alt+h" },
+        { "id": "Terminal.MoveFocusDown", "keys": "alt+j" },
+        { "id": "Terminal.MoveFocusUp", "keys": "alt+k" },
+        { "id": "Terminal.MoveFocusRight", "keys": "alt+l" },
+        { "id": "Terminal.CopyToClipboard", "keys": "ctrl+shift+c" },
+        { "id": "Terminal.PasteFromClipboard", "keys": "ctrl+shift+v" },
+        { "id": "Terminal.TogglePaneZoom", "keys": "alt+z" },
+        { "id": "Terminal.ToggleFocusMode", "keys": "alt+f" },
+        { "id": "Terminal.DuplicatePaneAuto", "keys": "alt+shift+d" },
+        { "id": "User.SplitPaneAuto", "keys": "ctrl+shift+enter" },
+        { "id": null, "keys": "f11" }
+    ],
+    "profiles": {
+        "defaults": {},
+        "list": [
+            {
+                "bellStyle": "window",
+                "experimental.rainbowSuggestions": true,
+                "font": {
+                    "builtinGlyphs": true,
+                    "colorGlyphs": true,
+                    "face": "Hack Nerd Font",
+                    "size": 12,
+                    "weight": "normal"
+                },
+                "guid": "{51855cb2-8cce-5362-8f54-464b92b32386}",
+                "hidden": false,
+                "historySize": 9001,
+                "name": "Ubuntu",
+                "opacity": 100,
+                "scrollbarState": "hidden",
+                "source": "CanonicalGroupLimited.Ubuntu_79rhkp1fndgsc",
+                "useAcrylic": false
+            }
+        ]
+    },
+    "showTabsFullscreen": false,
+    "showTabsInTitlebar": true,
+    "useAcrylicInTabRow": false
+}

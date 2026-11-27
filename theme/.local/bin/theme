@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+# Switch the colorscheme for nvim, bat, delta and Windows Terminal in one go.
+# Usage: theme [name | -h | --list]
+set -euo pipefail
+
+root="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/../../.." && pwd)"
+state="$root/theme/.config/theme/current"
+[ -f "$state" ] || echo catppuccin-frappe >"$state"
+
+list() {
+    grep -h '^\[delta "' "$root"/git/{catppuccin,gruvbox-material,everforest}.gitconfig |
+        sed 's/^\[delta "\(.*\)"\]/\1/'
+}
+
+usage() {
+    cat <<EOF
+Usage: theme [name]
+
+  theme            show the current theme and list all names
+  theme <name>     switch nvim, bat, delta and Windows Terminal to <name>
+  theme --list     print names only (used by tab completion)
+
+Names:
+  catppuccin-{latte,frappe,macchiato,mocha}
+  gruvbox-material-{hard,medium,soft}-{dark,light}-{material,mix,original}
+  everforest-{hard,medium,soft}-{dark,light}
+
+Current: $(cat "$state")
+EOF
+}
+
+case "${1:-}" in
+-h | --help) usage; exit 0 ;;
+--list) list; exit 0 ;;
+esac
+
+if [ $# -eq 0 ]; then
+    echo "current: $(cat "$state")"
+    list
+    exit 0
+fi
+
+name="$1"
+if ! list | grep -qx -- "$name"; then
+    echo "unknown theme: $name (run 'theme' to list)" >&2
+    exit 1
+fi
+
+# Catppuccin ships its bat themes with display names, e.g. "Catppuccin Frappe"
+bat_name="$name"
+case "$name" in
+catppuccin-*) flavour="${name#catppuccin-}"; bat_name="Catppuccin ${flavour^}" ;;
+esac
+
+echo "$name" >"$state"
+echo "[delta]
+    features = $name" >"$root/theme/.config/theme/git.conf"
+echo "export BAT_THEME=\"$bat_name\"" >"$root/theme/.config/theme/env.sh"
+
+bat_cmd="$(command -v batcat || command -v bat || true)"
+[ -n "$bat_cmd" ] && "$bat_cmd" cache --build >/dev/null
+"$root/theme/.local/bin/wt-sync" >/dev/null || echo "warning: wt-sync failed" >&2
+echo "theme set to $name (restart nvim, and run 'source ~/.bashrc' in open shells, to apply)"
