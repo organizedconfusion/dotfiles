@@ -3,7 +3,7 @@
 #
 # Author: Sean Jeffery
 #
-# Valid with clang-format 21
+# Valid with clang-format 23
 # Information on options can be found at
 # https://clang.llvm.org/docs/ClangFormatStyleOptions.html
 #
@@ -20,28 +20,26 @@
 
 # ---- General ----
 BasedOnStyle: LLVM
-Language: C
 
-# ---- Indendation and spacing ----
+# ---- Indentation and spacing ----
 IndentWidth: 4
 TabWidth: 4
 UseTab: Never
 
 # ---- Line length ----
-ColumnLimit: 110
+ColumnLimit: 100
 
 # ---- Comments ----
-ReflowComments: false
+ReflowComments: Always
 AlignTrailingComments:
   Kind: Never
-  OverEmptyLines: 1 # Only when Kind: Always
 
 # ---- Braces ----
 BreakBeforeBraces: Linux
 
 # ---- Single lines statement ----
-AllowShortIfStatementsOnASingleLine: WithoutElse
-AllowShortLoopsOnASingleLine: true
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
 AllowShortFunctionsOnASingleLine: Empty
 AllowShortCaseLabelsOnASingleLine: false
 
@@ -52,29 +50,30 @@ IndentCaseBlocks: false
 # ---- Alignments and wrapping ----
 BreakBeforeBinaryOperators: None
 BreakBeforeTernaryOperators: true
-AllowAllParametersOfDeclarationOnNextLine: false
-AllowAllArgumentsOnNextLine: false
 PackArguments:
   BinPack: BinPack
 PackParameters:
   BinPack: BinPack
 DerivePointerAlignment: false
 PointerAlignment: Right
-AlignAfterOpenBracket: BlockIndent
+AlignAfterOpenBracket: true
+BreakAfterOpenBracketFunction: true
+BreakAfterOpenBracketIf: true
+BreakAfterOpenBracketBracedList: true
+BreakBeforeCloseBracketFunction: true
+BreakBeforeCloseBracketIf: true
+BreakBeforeCloseBracketBracedList: true
 AlignOperands: false
 AlignConsecutiveBitFields:
   Enabled: true
   AcrossEmptyLines: false
   AcrossComments: false
-AlignConsecutiveDeclarations:
-  Enabled: false
-  AcrossEmptyLines: false
-  AcrossComments: false
-AlignConsecutiveAssignments:
-  Enabled: false
+AlignConsecutiveMacros:
+  Enabled: true
   AcrossEmptyLines: false
   AcrossComments: false
 AlignArrayOfStructures: Left
+MaxEmptyLinesToKeep: 1
 KeepEmptyLines:
   AtStartOfBlock: false
 
@@ -91,7 +90,9 @@ SpacesInParensOptions:
 SortIncludes: false
 IncludeBlocks: Preserve
 
-# ---- C++ ----
+# ---- C++ overrides ----
+# Everything above applies to C and C++. This second document only overrides for C++.
+---
 Language: Cpp
 
 BreakTemplateDeclarations: Yes
