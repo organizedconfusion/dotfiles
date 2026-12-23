@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Copy the tracked Windows Terminal settings (plus generated colour schemes) to Windows.
+# Copy the tracked Windows Terminal settings (plus colour schemes) to Windows.
 # Windows Terminal rewrites its settings file and does not follow WSL symlinks, so this copies.
 # A no-op outside WSL.
 set -euo pipefail
