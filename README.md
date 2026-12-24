@@ -13,6 +13,6 @@ If a directory structure changes, run `stow -R <dir>`.
 
 ## Themes
 
-`theme <name>` switches the colourscheme for nvim, bat, delta and Windows Terminal (run `theme` to list names).
+`theme <name>` switches the colourscheme for nvim, bat, delta, kitty and Windows Terminal (run `theme` to list names). The kitty theme comes from `kitten themes`, so it needs a network connection the first time; gruvbox-material variants all map to the one kitty theme for their hardness and light/dark.
 
 `windows-terminal/` is not a stow package: Windows Terminal doesn't follow WSL symlinks, so `wt-sync` (also run by `theme`) copies `settings.json` plus `schemes.json` to Windows. Edits made in the Windows Terminal UI are overwritten on the next sync.

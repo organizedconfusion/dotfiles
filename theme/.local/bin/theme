@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Switch the colorscheme for nvim, bat, delta and Windows Terminal in one go.
+# Switch the colorscheme for nvim, bat, delta, kitty and Windows Terminal in one go.
 # Usage: theme [name | -h | --list]
 set -euo pipefail
 
@@ -17,7 +17,7 @@ usage() {
 Usage: theme [name]
 
   theme            show the current theme and list all names
-  theme <name>     switch nvim, bat, delta and Windows Terminal to <name>
+  theme <name>     switch nvim, bat, delta, kitty and Windows Terminal to <name>
   theme --list     print names only (used by tab completion)
 
 Names:
@@ -52,6 +52,13 @@ case "$name" in
 catppuccin-*) flavour="${name#catppuccin-}"; bat_name="Catppuccin ${flavour^}" ;;
 esac
 
+# kitty's theme collection only has hardness and light/dark, so gruvbox-material variants collapse
+case "$name" in
+catppuccin-*) kitty_name="Catppuccin-${flavour^}" ;;
+everforest-*) IFS=- read -r _ hardness mode <<<"$name"; kitty_name="Everforest ${mode^} ${hardness^}" ;;
+gruvbox-material-*) IFS=- read -r _ _ hardness mode _ <<<"$name"; kitty_name="Gruvbox Material ${mode^} ${hardness^}" ;;
+esac
+
 echo "$name" >"$state"
 echo "[delta]
     features = $name" >"$root/theme/.config/theme/git.conf"
@@ -59,5 +66,15 @@ echo "export BAT_THEME=\"$bat_name\"" >"$root/theme/.config/theme/env.sh"
 
 bat_cmd="$(command -v batcat || command -v bat || true)"
 [ -n "$bat_cmd" ] && "$bat_cmd" cache --build >/dev/null
+
+kitty_conf="$root/kitty/.config/kitty/current-theme.conf"
+if command -v kitten >/dev/null; then
+    if kitten themes --dump-theme "$kitty_name" >"$kitty_conf.new"; then
+        mv "$kitty_conf.new" "$kitty_conf"
+    else
+        rm -f "$kitty_conf.new"
+        echo "warning: kitty theme '$kitty_name' failed" >&2
+    fi
+fi
 "$root/theme/.local/bin/wt-sync" >/dev/null || echo "warning: wt-sync failed" >&2
 echo "theme set to $name (restart nvim, and run 'source ~/.bashrc' in open shells, to apply)"
